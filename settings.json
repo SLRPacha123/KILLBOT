@@ -6,7 +6,7 @@
     "type": "offline"
   },
   "server": {
-    "ip": KillSPPm.aternos.me,
+    "ip": KillSPPm.aternos.me:38450,
     "port": 38450,
     "version": "",
     "try-creative": false
