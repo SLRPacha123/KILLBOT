@@ -6,10 +6,11 @@
     "type": "offline"
   },
   "server": {
-    "ip": "killstpm.aternos.me:38450",
+    "ip": "killstpm.aternos.me",
     "port": 38450,
     "version": "",
     "try-creative": false
+  }
   },
   "position": {
     "enabled": true,
